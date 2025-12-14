@@ -1,0 +1,228 @@
+/* general */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+li {
+  list-style: none;
+}
+hr {
+  margin: 10px;
+}
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+  
+}
+.container {
+  width: 90%;
+  height: auto;
+  margin: auto;
+}
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0 auto;
+  padding: 0;
+  color: #333;
+  width: 100vw;
+  transition: all 0.3s ease-in-out;
+}
+body.black-mode {
+  background-color: #333;
+  color: white;
+  
+}
+body.white-mode {
+  background-color: white;
+  color: #333;
+  
+}
+
+/* star header */
+
+.header {
+  width: 100vw;
+  height: 70px;
+  background-color: #989292;
+  display: flex;
+}
+.header-container {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .header-container .logo {
+  height: 100%;
+  width: 150px;
+}
+.header .header-container .logo .title {
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+.header .header-container .nav-list {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.header .header-container .nav-list .items {
+  width: 50px;
+  height: 50px;
+  background-color: #727171;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  position: relative;
+}
+.header .header-container .nav-list .items .compte-btn {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.header .header-container .nav-list .items img {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.header .header-container .nav-list .items .notification {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 15px;
+  height: 15px;
+  background-color: rgb(255, 0, 0);
+  border-radius: 50%;
+  border: 3px solid #989292;
+}
+.header .header-container .nav-list .items .link {
+  width: 50px;
+  height: 50px;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 10px 10px;
+  transition: 0.3s;
+  margin: 0 5px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hoveredText {
+  position: absolute;
+  width: 60px;
+  top: 60px;
+  left: -5px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  font-size: 12px;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+/* star drop */
+.drop-menu {
+  position: absolute;
+  top: 70px;
+  right: -30px;
+  width: 230px;
+  height: auto;
+  background-color: #aba8a8;
+  box-shadow: 0 2px 5px rgba(58, 58, 58, 0.2);
+  border-radius: 5px;
+  opacity: 0;
+  visibility: hidden;
+  gap: 5px;
+  transition:visibility 0.3s ease-in-out;
+}
+.drop-menu.show {
+  z-index: 1000;
+  opacity: 1;
+  visibility: visible;
+  display: flex;
+  flex-direction: column;
+}
+.drop-menu .user-name,
+.drop-menu .list {
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 5px;
+  background-color: #868484;
+  margin: 4px;
+  border-radius: 4px;
+  font-size: 15px;
+}
+.drop-menu .list:first-child {
+  background-color: transparent;
+  flex-direction: row;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bolder;
+  letter-spacing: 2px;
+}
+.drop-menu .list .user-name {
+  flex-direction: column;
+}
+.drop-menu .list.setting-list{
+  
+  height: auto;
+  transition:height 2s ease-in-out;
+}
+.drop-menu .list.setting-list.show {
+  background-color: rgb(24, 214, 7);
+  height: 120px;
+  transition:height 2s ease-in-out;
+}
+.line {
+  height: 1px;
+  width: auto;
+  background-color: #868484;
+  margin: 10px;
+}
+
+.drop-menu .list .toggle-Mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 3px;
+}
+.drop-menu .list .toggle-Mode.row-reverse {
+  flex-direction: row-reverse;
+}
+.drop-menu .list .toggle-Mode .btn-setting,
+.drop-menu .list .toggle-Mode .btn-switch-mode {
+  height: 30px;
+  width: 30px;
+  border-radius: 15px;
+  background-color: #e64545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.drop-menu .list .toggle-Mode .btn-setting {
+  background-color: transparent;
+  
+}
+
+/* end header */
